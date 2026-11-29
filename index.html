@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Sorry for Mayur 💗</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; overflow-x: hidden;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color: #713d59;
+    background: radial-gradient(circle at top left, #fff7fb, transparent 45%),
+                linear-gradient(145deg, #ffe8f1, #f3eaff 55%, #fff0f5);
+    display: flex; justify-content: center; align-items: center;
+    padding: 24px 14px;
+  }
+  .sparkle { position: fixed; color: #e89abb; opacity: .55; pointer-events:none; animation: float 7s ease-in-out infinite; }
+  .s1{top:8%;left:8%;font-size:25px}.s2{top:18%;right:9%;font-size:19px;animation-delay:1s}
+  .s3{bottom:13%;left:12%;font-size:22px;animation-delay:2s}.s4{bottom:8%;right:10%;font-size:27px;animation-delay:3s}
+  @keyframes float { 50% { transform: translateY(-18px) rotate(12deg); } }
+  .card {
+    width: min(100%, 610px); background: rgba(255,255,255,.84);
+    border: 1px solid #fff; border-radius: 28px; padding: 28px 22px;
+    text-align: center; box-shadow: 0 18px 55px rgba(179,108,145,.18);
+    position: relative; z-index: 1;
+  }
+  h1 { color:#c45e8d; font-size: clamp(27px,6vw,38px); margin: 5px 0 10px; }
+  .sub { color:#9b6682; line-height:1.6; }
+  .envelope-wrap { margin: 26px auto 12px; cursor:pointer; width:180px; }
+  .envelope { font-size:105px; filter: drop-shadow(0 8px 7px #e8b5cb); transition:.25s; }
+  .envelope-wrap:hover .envelope { transform: translateY(-7px) rotate(-4deg); }
+  input {
+    width: min(100%, 290px); padding:14px 16px; border:2px solid #f0bfd3;
+    border-radius:15px; font-size:16px; text-align:center; outline:none;
+    background:#fffafd; color:#713d59;
+  }
+  input:focus { border-color:#d77fa6; box-shadow:0 0 0 4px #fbe5ef; }
+  button {
+    border:0; border-radius:999px; padding:13px 22px; margin:12px 5px 0;
+    background:linear-gradient(135deg,#e98db3,#c987c9); color:white;
+    font-weight:700; font-size:15px; cursor:pointer;
+    box-shadow:0 7px 16px rgba(196,94,141,.2); transition:.2s;
+  }
+  button:hover { transform:translateY(-2px); }
+  #error { color:#c14e75; min-height:22px; font-size:14px; }
+  #letter { display:none; animation: appear .8s ease both; }
+  @keyframes appear { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:none} }
+  .teddy { font-size:90px; margin:10px 0 0; animation: bob 2s ease-in-out infinite; }
+  @keyframes bob { 50%{transform:translateY(-7px)} }
+  .sorry-title { font-size:clamp(23px,5vw,31px); color:#c45e8d; margin:4px 0; }
+  .from { color:#ad6d91; font-weight:700; margin:8px 0 20px; }
+  .letter-box {
+    text-align:left; background:#fff7fb; border:1px solid #f8dce8;
+    border-radius:20px; padding:20px; line-height:1.75; font-size:15px;
+  }
+  .letter-box p { margin:0 0 13px; }
+  .poem {
+    margin:18px 0; padding:17px 12px; border-radius:18px;
+    background:linear-gradient(135deg,#fff0f6,#f5edff); line-height:1.9;
+    color:#925274; font-style:italic;
+  }
+  .forgive { background:linear-gradient(135deg,#e778a7,#b67bd0); font-size:16px; }
+  .final-note { margin:17px 0 0; color:#bd5d8b; font-size:20px; font-weight:800; }
+  .tiny { font-size:12px; color:#b18ba0; margin-top:18px; }
+  @media(max-width:420px){.card{padding:23px 15px}.letter-box{padding:16px;font-size:14px}}
+</style>
+</head>
+<body>
+<div class="sparkle s1">♡</div><div class="sparkle s2">✧</div>
+<div class="sparkle s3">♡</div><div class="sparkle s4">✦</div>
+
+<main class="card">
+  <section id="lock">
+    <div style="font-size:14px;letter-spacing:2px;color:#bd7b9b">A TINY SURPRISE FOR YOU</div>
+    <h1>Hey Mayurrr! 💗</h1>
+    <p class="sub">Tumhare liye ek chhota sa letter hai...<br>but pehle secret password toh daalo! 🔐</p>
+    <div class="envelope-wrap" onclick="document.getElementById('password').focus()" aria-label="Envelope">
+      <div class="envelope">💌</div>
+    </div>
+    <p style="font-weight:700;margin-bottom:10px">Open your letter with your birthday 🎂</p>
+    <input id="password" type="password" placeholder="DDMMYYYY" inputmode="numeric" autocomplete="off">
+    <br><button onclick="unlock()">Unlock my letter 💞</button>
+    <div id="error"></div>
+    <div class="tiny">Psst... birthday yaad hai na? 👀</div>
+  </section>
+
+  <section id="letter">
+    <div class="teddy">🧸</div>
+    <div class="sorry-title">I am really very sorry 🥺💗</div>
+    <div class="from">from Lavisha ♡</div>
+
+    <div class="letter-box">
+      <p>Hiiii Mayurrrrr!! 💌</p>
+      <p>Sabse pehle toh ek baat — I AM REALLY, REALLY SORRYYYY!! 😭❤️</p>
+      <p>Pata hai, sirf sorry bol dene se sab kuch theek nahi ho jaata. Main ye bhi nahi chahti ki tu bas mera sorry padhkar zabardasti maan jaaye. Main bas chahti hoon ki tu samjhe ki teri friendship mere liye kitni special hai.</p>
+      <p>Mujhe nahi pata maine tujhe kitna hurt kiya hai, lekin trust me, mera intention kabhi bhi tujhe hurt karne ka nahi tha. Kabhi-kabhi hum bina soche kuch kar dete hain aur baad mein realise hota hai ki humne apne hi kisi special insaan ko upset kar diya. 🥺</p>
+      <p>Tu jaanta hai, har friendship mein nok-jhok hoti hai, thodi fights hoti hain, teasing hoti hai aur kabhi-kabhi ek doosre ka dimaag bhi kharab kar dete hain. BUT THAT'S WHAT MAKES A FRIENDSHIP SPECIAL!! 😭💗</p>
+      <p>Mujhe hamari stupid si baatein, random conversations, hasi-mazaak aur woh saari chhoti-chhoti memories achhi lagti hain.</p>
+      <p>Main nahi chahti ki meri ek galti ki wajah se hamari friendship mein awkwardness aa jaaye. Main apni galti samajhne aur use repeat na karne ki poori koshish karungi.</p>
+      <p>Tu mere liye sirf ek random friend nahi hai. YOU ARE SOMEONE WHOSE FRIENDSHIP I GENUINELY VALUE. ❤️</p>
+      <p>Main tujhe force nahi karungi ki tu abhi ke abhi maan jaaye. Tujhe jitna time chahiye le lena, bas meri baat ek baar dil se padh lena.</p>
+      <p>Ab please itna bhi bhaav mat khaa ki mujhe sorry ke saath application, affidavit aur 100 rupaye ka stamp paper bhi lagana pade. 😭😂</p>
+      <p><b>Once again, I am really sorry, Mayurrr. Please forgive me. 🥺💗</b></p>
+    </div>
+
+    <div class="poem">
+      Galti hui hai mujhse, ye maanta hai dil,<br>
+      Teri dosti ke bina sab lagta hai dull. 🥺<br>
+      Narazgi ko thoda sa side mein rakh de yaar,<br>
+      Ek baar muskura de, maan ja mere yaar. 💗<br>
+      Dosti hai special, ise yun na khona,<br>
+      Sorry keh rahi hoon... ab zyada mat rulana! 😭
+    </div>
+
+    <button class="forgive" onclick="forgive()">Maaf kiya aapane Lavisha ko? 🥹❤️</button>
+    <div id="response" style="font-weight:700;color:#b65f8c;margin-top:12px"></div>
+    <div class="final-note">ACADEMY A JAYA KAR YAARRR!!! 🏀😭</div>
+    <div class="tiny">Made with lots of sorrys & a little friendship magic ♡</div>
+  </section>
+</main>
+
+<script>
+function unlock() {
+  const value = document.getElementById('password').value.trim().toLowerCase();
+  const accepted = ['18052013','18/05/2013','18-05-2013','18 may 2013','18may2013','18.05.2013'];
+  if (accepted.includes(value)) {
+    document.getElementById('lock').style.display = 'none';
+    document.getElementById('letter').style.display = 'block';
+    window.scrollTo({top:0,behavior:'smooth'});
+  } else {
+    document.getElementById('error').textContent = 'Areee wrong password! Birthday try kar Mayurrr 😭';
+  }
+}
+document.getElementById('password').addEventListener('keydown', e => { if(e.key === 'Enter') unlock(); });
+function forgive() {
+  document.getElementById('response').textContent = 'YAYYYYY!! Thank youuu Mayurrr! Ab no more narazgi, okay? 🧸💗';
+}
+</script>
+</body>
+</html>
